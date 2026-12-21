@@ -47,7 +47,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=10153a2f" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=51c845ad" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
@@ -95,7 +95,7 @@
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Installing from PyPI" href="install_pip.html" />
-    <link rel="prev" title="MOABB Homepage" href="../index.html" />
+    <link rel="prev" title="EEG dataset catalog" href="../dataset_summary.html" />
     
     
     
@@ -175,8 +175,12 @@
 </div>
 <aside class="bd-header-announcement" aria-label="Announcement">
   <div class="bd-header-announcement__content">
-    Publishing results with MOABB?
-    <a class="moabb-announcement-cta" href="../cite.html">How to cite MOABB</a>
+    <strong>Using MOABB in academic work?</strong>
+    <a class="moabb-announcement-cta" href="../cite.html">Cite MOABB</a>
+    <span class="moabb-announcement-secondary">
+      DOI: <a href="https://doi.org/10.5281/zenodo.10034223">10.5281/zenodo.10034223</a> ·
+      Explore <a href="../paper_results.html">benchmark results</a>
+    </span>
 </div>
 </aside>
 
@@ -221,9 +225,9 @@
 <nav>
   <ul class="bd-navbar-elements navbar-nav">
     
-<li class="nav-item current active">
-  <a class="nav-link nav-internal" href="#" aria-current="page">
-    Installation
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../paper_results.html">
+    The largest EEG benchmark
   </a>
 </li>
 
@@ -231,6 +235,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../dataset_summary.html">
     Datasets
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    Installation
   </a>
 </li>
 
@@ -245,13 +256,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../api.html">
     API
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="../paper_results.html">
-    Benchmark
   </a>
 </li>
 
@@ -290,8 +294,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -364,16 +370,14 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
-  
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
-      <span class="fa-solid fa-outdent"></span>
-    </button>
   
 </div>
 
@@ -401,9 +405,9 @@
 <nav>
   <ul class="bd-navbar-elements navbar-nav">
     
-<li class="nav-item current active">
-  <a class="nav-link nav-internal" href="#" aria-current="page">
-    Installation
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../paper_results.html">
+    The largest EEG benchmark
   </a>
 </li>
 
@@ -411,6 +415,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../dataset_summary.html">
     Datasets
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    Installation
   </a>
 </li>
 
@@ -425,13 +436,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../api.html">
     API
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="../paper_results.html">
-    Benchmark
   </a>
 </li>
 
@@ -608,15 +612,44 @@ activated, install the stable release from <a class="reference external" href="h
 </div>
 <p>Next, run the <a class="reference internal" href="../index.html#quickstart-example"><span class="std std-ref">Quickstart</span></a> or follow
 <a class="reference internal" href="../auto_examples/tutorials/tutorial_0_plot_getting_started.html"><span class="doc">the first tutorial</span></a>.</p>
-<section id="other-installation-options">
-<h2>Other installation options<a class="headerlink" href="#other-installation-options" title="Link to this heading">#</a></h2>
-<ul class="simple">
-<li><p><a class="reference internal" href="install_pip.html#install-pip"><span class="std std-ref">Installing from PyPI</span></a> covers optional dependencies for deep learning, emissions tracking and visualization.</p></li>
-<li><p><a class="reference internal" href="install_source.html#install-source"><span class="std std-ref">Installation from Sources</span></a> explains how to test development versions and contribute changes.</p></li>
-</ul>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-text-center docutils">
+<div class="sd-card-header docutils">
+<p class="font-weight-bold mb-0 sd-card-text">Install via <code class="docutils literal notranslate"><span class="pre">pip</span></code></p>
+<p class="card-subtitle mt-0 sd-card-text">For Beginners</p>
+</div>
+<div class="sd-card-body docutils">
+<img alt="MOABB Installer with pip" src="../_images/moabb_install.png" />
+<p class="sd-card-text">Install the stable release and choose optional dependencies for
+deep learning, emissions tracking or interactive plots.</p>
+</div>
+<div class="sd-card-footer docutils">
+<p class="sd-card-text"><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-primary sd-shadow-sm font-weight-bold reference internal" href="install_pip.html#install-pip"><span>Installing from PyPI</span></a></p>
+</div>
+</div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm sd-text-center docutils">
+<div class="sd-card-header docutils">
+<p class="font-weight-bold mb-0 sd-card-text">Install from source</p>
+<p class="card-subtitle mt-0 sd-card-text">For Advanced Users</p>
+</div>
+<div class="sd-card-body docutils">
+<img alt="Terminal Window" src="https://mne.tools/stable/_images/mne_installer_console.png" />
+<p class="sd-card-text">Set up a development environment to test new features or
+contribute changes on GitHub.</p>
+</div>
+<div class="sd-card-footer docutils">
+<p class="sd-card-text"><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-primary sd-shadow-sm font-weight-bold reference internal" href="install_source.html#install-source"><span>Set up a development environment</span></a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
 <div class="toctree-wrapper compound">
 </div>
-</section>
 </section>
 
 
@@ -630,12 +663,12 @@ activated, install the stable release from <a class="reference external" href="h
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="../index.html"
+       href="../dataset_summary.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">MOABB Homepage</p>
+        <p class="prev-next-title">EEG dataset catalog</p>
       </div>
     </a>
     <a class="right-next"
@@ -653,24 +686,6 @@ activated, install the stable release from <a class="reference external" href="h
             </div>
             
             
-              
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
-                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
-
-
-  <div class="sidebar-secondary-item">
-<div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
-    <i class="fa-solid fa-list"></i> On this page
-  </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#other-installation-options">Other installation options</a></li>
-</ul>
-  </nav></div>
-
-</div></div>
               
             
           </div>

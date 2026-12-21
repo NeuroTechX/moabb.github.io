@@ -52,7 +52,7 @@
     <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/2.3.5/css/dataTables.dataTables.css" />
     <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/3.2.6/css/buttons.dataTables.css" />
     <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/fixedcolumns/5.0.4/css/fixedColumns.dataTables.css" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=10153a2f" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=51c845ad" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
@@ -103,8 +103,8 @@
     <link rel="canonical" href="https://moabb.neurotechx.com/docs/paper_results.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Citing MOABB and related publications" href="cite.html" />
-    <link rel="prev" title="moabb.benchmark" href="generated/moabb.benchmark.html" />
+    <link rel="next" title="EEG dataset catalog" href="dataset_summary.html" />
+    <link rel="prev" title="MOABB Homepage" href="index.html" />
     
     
     
@@ -184,8 +184,12 @@
 </div>
 <aside class="bd-header-announcement" aria-label="Announcement">
   <div class="bd-header-announcement__content">
-    Publishing results with MOABB?
-    <a class="moabb-announcement-cta" href="cite.html">How to cite MOABB</a>
+    <strong>Using MOABB in academic work?</strong>
+    <a class="moabb-announcement-cta" href="cite.html">Cite MOABB</a>
+    <span class="moabb-announcement-secondary">
+      DOI: <a href="https://doi.org/10.5281/zenodo.10034223">10.5281/zenodo.10034223</a> ·
+      Explore <a href="#">benchmark results</a>
+    </span>
 </div>
 </aside>
 
@@ -230,9 +234,9 @@
 <nav>
   <ul class="bd-navbar-elements navbar-nav">
     
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="install/install.html">
-    Installation
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    The largest EEG benchmark
   </a>
 </li>
 
@@ -240,6 +244,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="dataset_summary.html">
     Datasets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="install/install.html">
+    Installation
   </a>
 </li>
 
@@ -254,13 +265,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="api.html">
     API
-  </a>
-</li>
-
-
-<li class="nav-item current active">
-  <a class="nav-link nav-internal" href="#" aria-current="page">
-    Benchmark
   </a>
 </li>
 
@@ -299,8 +303,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -373,8 +379,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -406,9 +414,9 @@
 <nav>
   <ul class="bd-navbar-elements navbar-nav">
     
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="install/install.html">
-    Installation
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    The largest EEG benchmark
   </a>
 </li>
 
@@ -416,6 +424,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="dataset_summary.html">
     Datasets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="install/install.html">
+    Installation
   </a>
 </li>
 
@@ -430,13 +445,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="api.html">
     API
-  </a>
-</li>
-
-
-<li class="nav-item current active">
-  <a class="nav-link nav-internal" href="#" aria-current="page">
-    Benchmark
   </a>
 </li>
 
@@ -1577,20 +1585,20 @@ We use all the classes available in the dataset.</p>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="generated/moabb.benchmark.html"
+       href="index.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">moabb.benchmark</p>
+        <p class="prev-next-title">MOABB Homepage</p>
       </div>
     </a>
     <a class="right-next"
-       href="cite.html"
+       href="dataset_summary.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Citing MOABB and related publications</p>
+        <p class="prev-next-title">EEG dataset catalog</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>

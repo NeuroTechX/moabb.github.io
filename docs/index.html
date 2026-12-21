@@ -47,7 +47,7 @@
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-rendered-html.css?v=1277b6f3" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=10153a2f" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=51c845ad" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
@@ -94,7 +94,7 @@
     <link rel="canonical" href="https://moabb.neurotechx.com/docs/index.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Installation" href="install/install.html" />
+    <link rel="next" title="The largest EEG-based Benchmark for Open Science" href="paper_results.html" />
     
     
     
@@ -181,8 +181,12 @@
 </div>
 <aside class="bd-header-announcement" aria-label="Announcement">
   <div class="bd-header-announcement__content">
-    Publishing results with MOABB?
-    <a class="moabb-announcement-cta" href="cite.html">How to cite MOABB</a>
+    <strong>Using MOABB in academic work?</strong>
+    <a class="moabb-announcement-cta" href="cite.html">Cite MOABB</a>
+    <span class="moabb-announcement-secondary">
+      DOI: <a href="https://doi.org/10.5281/zenodo.10034223">10.5281/zenodo.10034223</a> ·
+      Explore <a href="paper_results.html">benchmark results</a>
+    </span>
 </div>
 </aside>
 
@@ -228,8 +232,8 @@
   <ul class="bd-navbar-elements navbar-nav">
     
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="install/install.html">
-    Installation
+  <a class="nav-link nav-internal" href="paper_results.html">
+    The largest EEG benchmark
   </a>
 </li>
 
@@ -237,6 +241,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="dataset_summary.html">
     Datasets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="install/install.html">
+    Installation
   </a>
 </li>
 
@@ -251,13 +262,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="api.html">
     API
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="paper_results.html">
-    Benchmark
   </a>
 </li>
 
@@ -296,8 +300,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -370,8 +376,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -406,8 +414,8 @@
   <ul class="bd-navbar-elements navbar-nav">
     
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="install/install.html">
-    Installation
+  <a class="nav-link nav-internal" href="paper_results.html">
+    The largest EEG benchmark
   </a>
 </li>
 
@@ -415,6 +423,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="dataset_summary.html">
     Datasets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="install/install.html">
+    Installation
   </a>
 </li>
 
@@ -429,13 +444,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="api.html">
     API
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="paper_results.html">
-    Benchmark
   </a>
 </li>
 
@@ -552,34 +560,174 @@
               
               
 <div>
-  <div class="moabb-hero">
-  <div>
-    <p class="moabb-kicker">Mother of all BCI Benchmarks</p>
-    <h1>Benchmark EEG pipelines with MOABB</h1>
-    <p>Compare brain–computer interface algorithms across open datasets using
-      the same preprocessing and evaluation protocol. MOABB works with
-      MNE-Python and scikit-learn.</p>
-    <nav class="moabb-quick-links" aria-label="Get started">
-      <a href="#quickstart" class="btn btn-moabb-primary">Quickstart</a>
-      <a href="dataset_summary.html" class="btn btn-moabb-secondary">Browse datasets</a>
-      <a href="install/install.html">Installation</a>
-    </nav>
+  <!-- MOABB Homepage Hero Section -->
+<section class="moabb-hero" aria-label="MOABB homepage hero">
+  <div class="container">
+    <div class="row align-items-center g-4 py-5">
+      <div class="col-12 col-lg-7 text-center text-lg-start">
+        <div class="d-flex flex-column flex-sm-row align-items-center align-items-sm-end gap-3 mb-3">
+          <img src="_static/moabb_notext.svg" alt="" class="moabb-hero-logo">
+          <div>
+            <h1 class="moabb-hero-title mb-1">MOABB</h1>
+            <p class="moabb-hero-subtitle mb-0">Mother of all BCI Benchmarks</p>
+          </div>
+        </div>
+
+        <p class="moabb-tagline mb-3">
+          Reproducible benchmarking for EEG-based BCIs: compare pipelines across datasets, paradigms, and evaluation
+          strategies with standardized results.
+        </p>
+
+        <ul class="moabb-hero-highlights mb-4">
+          <li><span><strong><a href="dataset_summary.html">210 EEG datasets</a></strong> (Motor Imagery, P300, SSVEP, c-VEP, and more)</span></li>
+          <li><span><strong>Fair evaluations</strong> (within-session, cross-session, cross-subject)</span></li>
+          <li><span><strong>Built on MNE + scikit-learn</strong> for flexible pipelines</span></li>
+        </ul>
+
+        <div class="moabb-quick-links">
+          <a href="#quickstart" class="btn btn-moabb-primary">
+            <i class="fas fa-rocket me-1"></i> Quickstart
+          </a>
+          <a href="install/install.html" class="btn btn-moabb-secondary">
+            <i class="fas fa-download me-1"></i> Install
+          </a>
+          <a href="auto_examples/index.html" class="btn btn-moabb-secondary">
+            <i class="fas fa-book me-1"></i> Examples
+          </a>
+          <a href="paper_results.html" class="btn btn-moabb-secondary">
+            <i class="fas fa-chart-bar me-1"></i> Benchmark
+          </a>
+          <a href="cite.html" class="btn btn-moabb-secondary">
+            <i class="fas fa-quote-left me-1"></i> Cite
+          </a>
+          <a href="https://github.com/NeuroTechX/moabb" class="btn btn-moabb-secondary" target="_blank" rel="noopener">
+            <i class="fab fa-github me-1"></i> GitHub
+          </a>
+        </div>
+
+        <div class="moabb-badges mt-3">
+          <a href="https://github.com/NeuroTechX/moabb/actions/workflows/test.yml?query=branch%3Adevelop" target="_blank" rel="noopener">
+            <img src="https://github.com/NeuroTechX/moabb/actions/workflows/test.yml/badge.svg?branch=develop" alt="Build Status">
+          </a>
+          <a href="https://pypi.org/project/moabb/" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/pypi/v/moabb?color=blue&style=flat-square" alt="PyPI">
+          </a>
+          <a href="https://pypi.org/project/moabb/" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/pypi/pyversions/moabb?style=flat-square" alt="Python">
+          </a>
+          <a href="https://pepy.tech/project/moabb" target="_blank" rel="noopener">
+            <img src="https://pepy.tech/badge/moabb" alt="Downloads">
+          </a>
+          <a href="https://github.com/NeuroTechX/moabb/stargazers" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/github/stars/NeuroTechX/moabb?style=flat-square" alt="GitHub Stars">
+          </a>
+          <a href="https://github.com/NeuroTechX/moabb/blob/develop/LICENSE" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/github/license/NeuroTechX/moabb?style=flat-square" alt="License">
+          </a>
+          <a href="https://github.com/psf/black" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/badge/code%20style-black-000000.svg?style=flat-square" alt="Code style: black">
+          </a>
+          <a href="https://doi.org/10.5281/zenodo.10034223" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.10034223-007ec6.svg?style=flat-square" alt="DOI 10.5281/zenodo.10034223">
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="moabb-hero-visual">
+          <img
+            class="img-fluid"
+            src="_static/homepage/datasets_overview.png"
+            width="800" height="388"
+            alt="Participants in the MOABB benchmark grouped by motor imagery, P300 and SSVEP dataset"
+            loading="eager"
+          >
+        </div>
+      </div>
+    </div>
   </div>
-  <a class="moabb-hero-visual" href="paper_results.html">
-    <img src="_static/homepage/datasets_overview.png"
-         width="800" height="388"
-         alt="Participants in the benchmark grouped by motor imagery, P300 and SSVEP datasets">
-    <span>Explore benchmark results <span aria-hidden="true">→</span></span>
-  </a>
+</section>
+
+<!-- Homepage Feature Gallery -->
+<div class="container moabb-gallery-container">
+  <div class="d-flex flex-wrap flex-row justify-content-center">
+    
+      <div class="col-12 col-sm-6 col-lg-4 px-2 my-2">
+        <div class="card frontpage-gallery">
+          <a href="dataset_summary.html">
+            <img class="card-img moabb-card" src="_static/homepage/datasets_overview.png" alt="" loading="lazy">
+            <div class="card-img-overlay px-3 py-2">
+              <p class="lead mb-1 fadeout gallery-title">Datasets</p>
+              <p class="card-text fadeout gallery-text">Access EEG datasets for motor imagery, P300, SSVEP, and c-VEP paradigms.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    
+      <div class="col-12 col-sm-6 col-lg-4 px-2 my-2">
+        <div class="card frontpage-gallery">
+          <a href="api.html#evaluations">
+            <img class="card-img moabb-card" src="_static/homepage/crosssubj.png" alt="" loading="lazy">
+            <div class="card-img-overlay px-3 py-2">
+              <p class="lead mb-1 fadeout gallery-title">Evaluations</p>
+              <p class="card-text fadeout gallery-text">Cross-session, cross-subject, and within-session evaluation schemes.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    
+      <div class="col-12 col-sm-6 col-lg-4 px-2 my-2">
+        <div class="card frontpage-gallery">
+          <a href="auto_examples/advanced_examples/plot_pre_processing_steps.html">
+            <img class="card-img moabb-card" src="_static/homepage/architecture.png" alt="" loading="lazy">
+            <div class="card-img-overlay px-3 py-2">
+              <p class="lead mb-1 fadeout gallery-title">Preprocessing</p>
+              <p class="card-text fadeout gallery-text">Flexible preprocessing pipelines with MNE-Python integration.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    
+      <div class="col-12 col-sm-6 col-lg-4 px-2 my-2">
+        <div class="card frontpage-gallery">
+          <a href="auto_examples/paradigm_examples/index.html">
+            <img class="card-img moabb-card" src="_static/moabb_logo.png" alt="" loading="lazy">
+            <div class="card-img-overlay px-3 py-2">
+              <p class="lead mb-1 fadeout gallery-title">Paradigms</p>
+              <p class="card-text fadeout gallery-text">Motor imagery, P300, SSVEP, and other BCI paradigms ready to use.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    
+      <div class="col-12 col-sm-6 col-lg-4 px-2 my-2">
+        <div class="card frontpage-gallery">
+          <a href="auto_examples/advanced_examples/plot_statistical_analysis.html">
+            <img class="card-img moabb-card" src="_static/homepage/statistical_analysis.png" alt="" loading="lazy">
+            <div class="card-img-overlay px-3 py-2">
+              <p class="lead mb-1 fadeout gallery-title">Analysis & Statistics</p>
+              <p class="card-text fadeout gallery-text">Comprehensive analysis tools, statistical tests, and visualizations.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    
+      <div class="col-12 col-sm-6 col-lg-4 px-2 my-2">
+        <div class="card frontpage-gallery">
+          <a href="paper_results.html">
+            <img class="card-img moabb-card" src="_static/homepage/withinsess.png" alt="" loading="lazy">
+            <div class="card-img-overlay px-3 py-2">
+              <p class="lead mb-1 fadeout gallery-title">Benchmark Results</p>
+              <p class="card-text fadeout gallery-text">Explore the largest BCI EEG benchmark with standardized results.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    
+  </div>
 </div>
-<nav class="moabb-topics" aria-label="Explore MOABB">
-  <a href="auto_examples/index.html">Examples</a>
-  <a href="auto_examples/paradigm_examples/index.html">Paradigms</a>
-  <a href="auto_examples/advanced_examples/plot_pre_processing_steps.html">Preprocessing</a>
-  <a href="api.html#evaluations">Evaluations</a>
-  <a href="auto_examples/advanced_examples/plot_statistical_analysis.html">Statistical analysis</a>
-  <a href="api.html">API reference</a>
-</nav>
+
+<hr class="moabb-divider">
   
   <section id="moabb-homepage">
 <h2 class="rubric" id="quickstart"><span id="quickstart-example"></span>Quickstart</h2>
@@ -817,11 +965,11 @@ because then we can get right on it.</p>
                   
 <div class="prev-next-area">
     <a class="right-next"
-       href="install/install.html"
+       href="paper_results.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Installation</p>
+        <p class="prev-next-title">The largest EEG-based Benchmark for Open Science</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
