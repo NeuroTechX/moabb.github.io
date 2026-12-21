@@ -35,14 +35,7 @@
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-rendered-html.css?v=1277b6f3" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=d694e5f0" />
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" />
-    <link rel="stylesheet" type="text/css" href="_static/css/macro-table.css?v=4c18d17a" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/2.2.0/css/dataTables.dataTables.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/3.2.6/css/buttons.dataTables.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/searchpanes/2.3.5/css/searchPanes.dataTables.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/select/3.1.3/css/select.dataTables.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/fixedheader/4.0.6/css/fixedHeader.dataTables.css" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=10153a2f" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
@@ -82,26 +75,17 @@
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://moabb.neurotechx.com/dev/_static/versions.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'stable';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
-            true;
+            false;
         </script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.datatables.net/2.2.0/js/dataTables.js"></script>
-    <script src="https://cdn.datatables.net/buttons/3.2.6/js/dataTables.buttons.js"></script>
-    <script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.html5.js"></script>
-    <script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.colVis.js"></script>
-    <script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.print.js"></script>
-    <script src="https://cdn.datatables.net/select/3.1.3/js/dataTables.select.js"></script>
-    <script src="https://cdn.datatables.net/searchpanes/2.3.5/js/dataTables.searchPanes.js"></script>
-    <script src="https://cdn.datatables.net/searchpanes/2.3.5/js/searchPanes.dataTables.js"></script>
-    <script src="https://cdn.datatables.net/fixedheader/4.0.6/js/dataTables.fixedHeader.js"></script>
-    <script src="_static/js/sortable-numeric.js?v=9b328e85"></script>
-    <script src="_static/js/section-nav-hierarchy.js?v=c53969c2"></script>
-    <script src="_static/js/macro-table.js?v=c799a707"></script>
+    <script src="_static/js/section-nav-hierarchy.js?v=530382ea"></script>
     <link rel="canonical" href="https://moabb.neurotechx.com/docs/py-modindex.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
 
+    
+    <meta name="robots" content="noindex,follow">
+    
     
     
 
@@ -116,7 +100,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "MOABB",
-          "item": "https://moabb.neurotechx.com/docs/"
+          "item": "https://moabb.neurotechx.com/docs/index.html"
         },
         {
           "@type": "ListItem",
@@ -182,12 +166,8 @@
 </div>
 <aside class="bd-header-announcement" aria-label="Announcement">
   <div class="bd-header-announcement__content">
-    <strong>Using MOABB in academic work?</strong>
-    <a class="moabb-announcement-cta" href="cite.html">Cite MOABB</a>
-    <span class="moabb-announcement-secondary">
-      DOI: <a href="https://doi.org/10.5281/zenodo.10034223">10.5281/zenodo.10034223</a> ·
-      Explore <a href="paper_results.html">benchmark results</a>
-    </span>
+    Publishing results with MOABB?
+    <a class="moabb-announcement-cta" href="cite.html">How to cite MOABB</a>
 </div>
 </aside>
 
@@ -233,8 +213,8 @@
   <ul class="bd-navbar-elements navbar-nav">
     
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="paper_results.html">
-    The largest EEG benchmark
+  <a class="nav-link nav-internal" href="install/install.html">
+    Installation
   </a>
 </li>
 
@@ -242,13 +222,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="dataset_summary.html">
     Datasets
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="install/install.html">
-    Installation
   </a>
 </li>
 
@@ -263,6 +236,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="api.html">
     API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="paper_results.html">
+    Benchmark
   </a>
 </li>
 
@@ -301,10 +281,8 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
         </div>
       
@@ -377,10 +355,8 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
     </div>
   
@@ -415,8 +391,8 @@
   <ul class="bd-navbar-elements navbar-nav">
     
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="paper_results.html">
-    The largest EEG benchmark
+  <a class="nav-link nav-internal" href="install/install.html">
+    Installation
   </a>
 </li>
 
@@ -424,13 +400,6 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="dataset_summary.html">
     Datasets
-  </a>
-</li>
-
-
-<li class="nav-item ">
-  <a class="nav-link nav-internal" href="install/install.html">
-    Installation
   </a>
 </li>
 
@@ -445,6 +414,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="api.html">
     API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="paper_results.html">
+    Benchmark
   </a>
 </li>
 
@@ -579,11 +555,6 @@
               id="toggle-1" style="display: none" alt="-" /></td>
        <td>
        <code class="xref">moabb</code></td><td>
-       <em></em></td></tr>
-     <tr class="cg-1">
-       <td></td>
-       <td>&#160;&#160;&#160;
-       <a href="dataset_summary.html#module-moabb.datasets"><code class="xref">moabb.datasets</code></a></td><td>
        <em></em></td></tr>
      <tr class="cg-1">
        <td></td>
