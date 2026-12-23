@@ -12,9 +12,9 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://moabb.neurotechx.com/docs/generated/moabb.evaluations.CrossSubjectMode.html" />
 <meta property="og:site_name" content="MOABB - Mother of all BCI Benchmarks" />
+<meta property="og:description" content="CrossSubjectMode in MOABB. Target data made available in a cross-subject benchmark." />
 <meta property="og:image" content="https://moabb.neurotechx.com/docs/_static/moabb_og_card.png" />
 <meta property="og:image:alt" content="MOABB – reproducible EEG and BCI benchmarking in Python" />
-<meta property="og:description" content="CrossSubjectMode in MOABB. Target data made available in a cross-subject benchmark." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@NeuroTechX" />
 
@@ -986,7 +986,16 @@ are routed, and whether prediction is blockwise or trialwise.</p>
 <a class="reference internal" href="moabb.evaluations.CrossSubjectEvaluation.html#moabb.evaluations.CrossSubjectEvaluation" title="moabb.evaluations.CrossSubjectEvaluation"><code class="xref py py-class docutils literal notranslate"><span class="pre">moabb.evaluations.CrossSubjectEvaluation</span></code></a>.</p>
 </dd></dl>
 
-<div style='clear:both'></div></section>
+<section id="examples-using-moabb-evaluations-crosssubjectmode">
+<h2>Examples using <code class="docutils literal notranslate"><span class="pre">moabb.evaluations.CrossSubjectMode</span></code><a class="headerlink" href="#examples-using-moabb-evaluations-crosssubjectmode" title="Link to this heading">#</a></h2>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A cross-subject benchmark asks whether a model trained on several people can generalize to a person it has never seen. This is harder than a random train/test split because EEG covariance matrices vary substantially between people, even when they perform the same task."><img alt="" src="../_images/sphx_glr_plot_cross_subject_transfer_rpa_thumb.png" />
+<p><a class="reference internal" href="../auto_examples/how_to_benchmark/plot_cross_subject_transfer_rpa.html"><span class="doc">Cross-subject transfer with Riemannian alignment</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Cross-subject transfer with Riemannian alignment</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Minimum Distance to Mean (MDM) [1]_ represents each class by one Riemannian mean covariance matrix. In a cross-subject setting, pooling every source subject into one mean can hide useful subject structure."><img alt="" src="../_images/sphx_glr_plot_cross_subject_transfer_sp_mdm_thumb.png" />
+<p><a class="reference internal" href="../auto_examples/how_to_benchmark/plot_cross_subject_transfer_sp_mdm.html"><span class="doc">Trialwise cross-subject subject-prototype classification</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Trialwise cross-subject subject-prototype classification</div>
+</div></div><div style='clear:both'></div></section>
+</section>
 
 
 </div>
@@ -1036,6 +1045,7 @@ are routed, and whether prediction is blockwise or trialwise.</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#moabb.evaluations.CrossSubjectMode"><code class="docutils literal notranslate"><span class="pre">CrossSubjectMode</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#examples-using-moabb-evaluations-crosssubjectmode">Examples using <code class="docutils literal notranslate"><span class="pre">moabb.evaluations.CrossSubjectMode</span></code></a></li>
 </ul>
   </nav></div>
 

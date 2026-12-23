@@ -987,35 +987,9 @@ ignoring the stim channel and events of the dataset.</p>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>fmin</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 7</em><em>)</em>) – cutoff frequency (Hz) for the high pass filter</p></li>
 <li><p><strong>fmax</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 45</em><em>)</em>) – cutoff frequency (Hz) for the low pass filter</p></li>
-<li><p><strong>baseline</strong> (<em>None</em><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><em>tuple</em></a><em> of </em><em>length 2</em>) – The time interval to consider as “baseline” when applying baseline
-correction. If None, do not apply baseline correction.
-If a tuple (a, b), the interval is between a and b (in seconds),
-including the endpoints.
-Correction is applied by computing the mean of the baseline period
-and subtracting it from the data (see mne.Epochs).</p></li>
-<li><p><strong>channels</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em> or </em><em>None</em>) – List of channel to select. If None, use all EEG channels available in
-the dataset. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>resample</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>None</em>) – If not None, resample the eeg data with the sampling rate provided.
-Resampled epochs have the number of samples <a class="reference external" href="https://mne.tools/stable/generated/mne.Epochs.html#mne.Epochs" title="(in MNE v1.13)"><code class="xref py py-class docutils literal notranslate"><span class="pre">mne.Epochs</span></code></a> gives
-for the epoch window at that rate (e.g. 601 for 0-3 s at 200 Hz),
-whatever the native sampling rate: samples that resampling places
-after the window are dropped. Downsampling by more than a factor of
-two can give one sample less (MNE rounds the resampled length); when
-the recordings of one <code class="docutils literal notranslate"><span class="pre">get_data</span></code> call differ in this way, all epochs
-are cut to the shortest length. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>length</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 5.0</em><em>)</em>) – Length of the epochs in seconds.</p></li>
-<li><p><strong>stride</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 10.0</em><em>)</em>) – Stride between epochs in seconds.</p></li>
-<li><p><strong>start_offset</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 0.0</em><em>)</em>) – Start from the beginning of the raw recordings in seconds.</p></li>
-<li><p><strong>stop_offset</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> | </em><em>None</em><em> (</em><em>default None</em><em>)</em>) – Stop offset from beginning of raw recordings in seconds.
-If None, set to be the end of the recording.</p></li>
-<li><p><strong>marker</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> (</em><em>default -1</em><em>)</em>) – Marker to use for the events created.</p></li>
 </ul>
 </dd>
 </dl>
-<p class="rubric">Notes</p>
-<div class="versionadded">
-<p><span class="versionmodified added">Added in version 1.0.0.</span></p>
-</div>
 </dd></dl>
 
 <section id="examples-using-moabb-paradigms-fixedintervalwindowsprocessing">

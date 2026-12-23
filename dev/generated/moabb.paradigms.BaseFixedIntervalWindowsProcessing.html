@@ -12,9 +12,9 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://moabb.neurotechx.com/docs/generated/moabb.paradigms.BaseFixedIntervalWindowsProcessing.html" />
 <meta property="og:site_name" content="MOABB - Mother of all BCI Benchmarks" />
+<meta property="og:description" content="BaseFixedIntervalWindowsProcessing in MOABB. Base class for fixed interval windows processing." />
 <meta property="og:image" content="https://moabb.neurotechx.com/docs/_static/moabb_og_card.png" />
 <meta property="og:image:alt" content="MOABB – reproducible EEG and BCI benchmarking in Python" />
-<meta property="og:description" content="BaseFixedIntervalWindowsProcessing in MOABB. Base class for fixed interval windows processing." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@NeuroTechX" />
 
@@ -985,23 +985,6 @@ ignoring the stim channel and events of the dataset.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>filters</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a>) – Bank of bandpass filter to apply. Defaults to <code class="docutils literal notranslate"><span class="pre">[[7,</span> <span class="pre">35]]</span></code>.</p></li>
-<li><p><strong>baseline</strong> (<em>None</em><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><em>tuple</em></a><em> of </em><em>length 2</em>) – The time interval to consider as “baseline” when applying baseline
-correction. If None, do not apply baseline correction.
-If a tuple (a, b), the interval is between a and b (in seconds),
-including the endpoints.
-Correction is applied by computing the mean of the baseline period
-and subtracting it from the data (see mne.Epochs).</p></li>
-<li><p><strong>channels</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em> or </em><em>None</em>) – List of channel to select. If None, use all EEG channels available in
-the dataset. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>resample</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>None</em>) – If not None, resample the eeg data with the sampling rate provided.
-Resampled epochs have the number of samples <a class="reference external" href="https://mne.tools/stable/generated/mne.Epochs.html#mne.Epochs" title="(in MNE v1.13)"><code class="xref py py-class docutils literal notranslate"><span class="pre">mne.Epochs</span></code></a> gives
-for the epoch window at that rate (e.g. 601 for 0-3 s at 200 Hz),
-whatever the native sampling rate: samples that resampling places
-after the window are dropped. Downsampling by more than a factor of
-two can give one sample less (MNE rounds the resampled length); when
-the recordings of one <code class="docutils literal notranslate"><span class="pre">get_data</span></code> call differ in this way, all epochs
-are cut to the shortest length. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
 <li><p><strong>length</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 5.0</em><em>)</em>) – Length of the epochs in seconds.</p></li>
 <li><p><strong>stride</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 10.0</em><em>)</em>) – Stride between epochs in seconds.</p></li>
 <li><p><strong>start_offset</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> (</em><em>default 0.0</em><em>)</em>) – Start from the beginning of the raw recordings in seconds.</p></li>
@@ -1040,7 +1023,13 @@ dataset does not contain any of the required events.</p>
 
 </dd></dl>
 
-<div style='clear:both'></div></section>
+<section id="examples-using-moabb-paradigms-basefixedintervalwindowsprocessing">
+<h2>Examples using <code class="docutils literal notranslate"><span class="pre">moabb.paradigms.BaseFixedIntervalWindowsProcessing</span></code><a class="headerlink" href="#examples-using-moabb-paradigms-basefixedintervalwindowsprocessing" title="Link to this heading">#</a></h2>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="This example shows how to process a dataset using the moabb.paradigms.FixedIntervalWindowsProcessing paradigm. This paradigm creates epochs at fixed intervals, ignoring the stim channel and events of the datasets. Therefore, it is compatible with all the datasets. Unfortunately, this paradigm is not compatible with the MOABB evaluation framework. However, it can be used to process datasets for unsupervised algorithms."><img alt="" src="../_images/sphx_glr_plot_fixed_interval_windows_thumb.png" />
+<p><a class="reference internal" href="../auto_examples/data_management_and_configuration/plot_fixed_interval_windows.html"><span class="doc">Fixed interval windows processing</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Fixed interval windows processing</div>
+</div></div><div style='clear:both'></div></section>
+</section>
 
 
 </div>
@@ -1094,6 +1083,7 @@ dataset does not contain any of the required events.</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#moabb.paradigms.BaseFixedIntervalWindowsProcessing.is_valid"><code class="docutils literal notranslate"><span class="pre">BaseFixedIntervalWindowsProcessing.is_valid()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#examples-using-moabb-paradigms-basefixedintervalwindowsprocessing">Examples using <code class="docutils literal notranslate"><span class="pre">moabb.paradigms.BaseFixedIntervalWindowsProcessing</span></code></a></li>
 </ul>
   </nav></div>
 

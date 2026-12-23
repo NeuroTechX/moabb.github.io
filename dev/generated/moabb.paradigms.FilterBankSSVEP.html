@@ -985,41 +985,7 @@ frequencies of considered events.
 Metric is ‘roc-auc’ if 2 classes and ‘accuracy’ if more.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>filters</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> | </em><em>None</em><em> (</em><em>default None</em><em>)</em>) – If None, bandpass set around freqs of events with [f_n-0.5, f_n+0.5]</p></li>
-<li><p><strong>events</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em> or </em><em>None</em>) – Events to use for epoching. If None, default to all events defined in
-the dataset. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>n_classes</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em> or </em><em>None</em><em> (</em><em>default None</em><em>)</em>) – Number of classes each dataset must have. All dataset classes if None.</p></li>
-<li><p><strong>tmin</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – Start time (in second) of the epoch, relative to the dataset specific
-task interval e.g. tmin = 1 would mean the epoch will start 1 second
-after the beginning of the task as defined by the dataset.
-Defaults to <code class="docutils literal notranslate"><span class="pre">0.0</span></code>.</p></li>
-<li><p><strong>tmax</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>None</em>) – End time (in second) of the epoch, relative to the beginning of the
-dataset specific task interval. tmax = 5 would mean the epoch will end
-5 second after the beginning of the task as defined in the dataset. If
-None, use the dataset value. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>baseline</strong> (<em>None</em><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><em>tuple</em></a><em> of </em><em>length 2</em>) – The time interval to consider as “baseline” when applying baseline
-correction. If None, do not apply baseline correction.
-If a tuple (a, b), the interval is between a and b (in seconds),
-including the endpoints.
-Correction is applied by computing the mean of the baseline period
-and subtracting it from the data (see mne.Epochs).</p></li>
-<li><p><strong>channels</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em> or </em><em>None</em>) – List of channel to select. If None, use all EEG channels available in
-the dataset. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>resample</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em> or </em><em>None</em>) – If not None, resample the eeg data with the sampling rate provided.
-Resampled epochs have the number of samples <a class="reference external" href="https://mne.tools/stable/generated/mne.Epochs.html#mne.Epochs" title="(in MNE v1.13)"><code class="xref py py-class docutils literal notranslate"><span class="pre">mne.Epochs</span></code></a> gives
-for the epoch window at that rate (e.g. 601 for 0-3 s at 200 Hz),
-whatever the native sampling rate: samples that resampling places
-after the window are dropped. Downsampling by more than a factor of
-two can give one sample less (MNE rounds the resampled length); when
-the recordings of one <code class="docutils literal notranslate"><span class="pre">get_data</span></code> call differ in this way, all epochs
-are cut to the shortest length. Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>scorer</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em>, </em><em>callable</em><em>, or </em><em>None</em>) – Sklearn-compatible string or a compatible sklearn scorer.
-If None, and n_classes==2 use the roc_auc, else use accuracy.
-Defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
-<li><p><strong>reject_by_annotation</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><em>bool</em></a>) – If True, reject epochs overlapping annotations whose description starts
-with <code class="docutils literal notranslate"><span class="pre">bad</span></code>. Defaults to <code class="docutils literal notranslate"><span class="pre">True</span></code>.</p></li>
-</ul>
+<dd class="field-odd"><p><strong>filters</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> | </em><em>None</em><em> (</em><em>default None</em><em>)</em>) – If None, bandpass set around freqs of events with [f_n-0.5, f_n+0.5]</p>
 </dd>
 </dl>
 </dd></dl>
